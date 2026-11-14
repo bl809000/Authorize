@@ -2,11 +2,11 @@
   "device" : "2D15B0607D2FC078A2B3525586AB2DB8E1F2B51F74BEB923839F9932030F4249",
   "product" : "kongzhimeihua",
   "expire" : "permanent",
-  "serial" : "7E5DE7D4F06244BFAF0277545922961F",
+  "serial" : "B6B59F673F074404B13D1C38BCD21A13",
   "user" : "未命名用户",
   "level" : "Release",
-  "signature" : "MEYCIQCiOuBtb718sREh4XHPu3W\/XjVJfMMo4e4ELHsD6iaHtgIhAKHJqxTWte7wnEKlhAOR+4MK2+HvH756jKAGlRYfjXbl",
+  "signature" : "MEQCIDZuc3zJhwamnTERnNegR9Yrh28IMshyGQ0\/KPIY+2+kAiAtVmLga6\/jwD2bdscJ8mnNsaTsbv7ZtV3p13yz0oH8iw==",
   "version" : 2,
-  "leaseUntil" : 1794055473,
-  "issuedAt" : 1793450673
+  "leaseUntil" : 1795266420,
+  "issuedAt" : 1794661620
 }
