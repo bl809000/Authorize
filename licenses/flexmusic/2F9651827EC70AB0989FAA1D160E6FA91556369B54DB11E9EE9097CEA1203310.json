@@ -2,11 +2,11 @@
   "device" : "2F9651827EC70AB0989FAA1D160E6FA91556369B54DB11E9EE9097CEA1203310",
   "product" : "flexmusic",
   "expire" : "permanent",
-  "serial" : "79CBD7DC5D5B49F19573A129AC11D03A",
+  "serial" : "9C6D845A0E9349EEB3AEAEEED4C3B942",
   "user" : "未命名用户",
   "level" : "Release",
-  "signature" : "MEUCIQC7rqTMy34Bn28Um1mJakMCAbewh0VU3e\/t4APUwmaY7QIgPbKc82jkeHi+KTiQ6plR8t9Q\/a9HTjHY2mBm\/qQyR5E=",
+  "signature" : "MEUCIQDLniqXngaz2swv3xddc66vDCVdCM0lgFA5VHZwZwIUqwIgbu3RykXmgxC+qLqmKVbJL7LKNbvftbz33D6BrDFLMCI=",
   "version" : 2,
-  "leaseUntil" : 1789381225,
-  "issuedAt" : 1788776425
+  "leaseUntil" : 1795266324,
+  "issuedAt" : 1794661524
 }
